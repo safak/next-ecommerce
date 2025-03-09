@@ -17,7 +17,8 @@ const config: Config = {
         yosemiteivory: '#EDD9B7',
         meadow: '#C46D52',
         sunshine: '#f1ba42',
-        cream: '#FBF1E5'
+        cream: '#FBF1E5',
+        yellow: '#ffbd59'
 
 
       },

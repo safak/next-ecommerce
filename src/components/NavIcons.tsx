@@ -41,17 +41,17 @@ const NavIcons = () => {
   }, [isProfileOpen]);
 
   return (
-    <div className="flex items-center gap-4 xl:gap-6 relative">
+    <div className="flex items-center relative gap-x-4">
       <Image
         src="/profile.png"
         alt="Profile Icon"
-        width={22}
-        height={22}
+        width={25}
+        height={25}
         className="cursor-pointer"
         onClick={handleProfile}
       />
       {isProfileOpen && (
-        <div className="absolute p-4 rounded-md top-12 left-0 bg-white text-black text-sm shadow-[0_3px_10px_rgb(0,0,0,0.2)] z-20 profile-dropdown">
+        <div className="absolute p-4 rounded-md top-12 left-0 bg-cream text-black text-sm shadow-[0_3px_10px_rgb(0,0,0,0.2)] z-20 profile-dropdown">
           
           <Link href="/" className="block">Профил</Link>
           <div className="mt-2 cursor-pointer">Отпиши се</div>
@@ -60,20 +60,20 @@ const NavIcons = () => {
       <Image
         src="/notification.png"
         alt="Notifications Icon"
-        width={22}
-        height={22}
+        width={25}
+        height={25}
         className="cursor-pointer"
       />
       <div className="relative cursor-pointer">
       <Image
         src="/cart.png"
         alt="Cart Icon"
-        width={22}
-        height={22}
+        width={25}
+        height={25}
         className="cursor-pointer"
         onClick={()=> setIsCartOpen((prev) => !prev)}
       />
-      <div className="absolute -top-2 -right-3 w-4 h-4 bg-cream rounded-full text-black text-sm flex items-center justify-center">2</div>
+      <div className="absolute  bottom-4 left-5 w-4 h-4 bg-black rounded-full text-cream text-sm flex items-center justify-center">2</div>
       </div>
       {isCartOpen && <CartModal/>}
     </div>
