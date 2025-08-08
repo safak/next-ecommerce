@@ -11,7 +11,7 @@ const CategoryList = () => {
         >
           <div className="relative bg-slate-100 w-full h-96">
             <Image
-              src="https://www.pexels.com/photo/graceful-woman-dancing-in-a-field-of-green-33217640/"
+              src="https://images.pexels.com/photos/2983464/pexels-photo-2983464.jpeg"
               alt=""
               fill
               sizes="20vw"
@@ -28,7 +28,7 @@ const CategoryList = () => {
         >
           <div className="relative bg-slate-100 w-full h-96">
             <Image
-              src="https://www.pexels.com/photo/graceful-woman-dancing-in-a-field-of-green-33217640/"
+              src="https://images.pexels.com/photos/936075/pexels-photo-936075.jpeg"
               alt=""
               fill
               sizes="20vw"
@@ -45,7 +45,7 @@ const CategoryList = () => {
         >
           <div className="relative bg-slate-100 w-full h-96">
             <Image
-              src="https://www.pexels.com/photo/graceful-woman-dancing-in-a-field-of-green-33217640/"
+              src="/zek.jpeg"
               alt=""
               fill
               sizes="20vw"
@@ -62,7 +62,7 @@ const CategoryList = () => {
         >
           <div className="relative bg-slate-100 w-full h-96">
             <Image
-              src="https://www.pexels.com/photo/graceful-woman-dancing-in-a-field-of-green-33217640/"
+              src="https://images.pexels.com/photos/2982100/pexels-photo-2982100.jpeg"
               alt=""
               fill
               sizes="20vw"
@@ -142,7 +142,6 @@ const CategoryList = () => {
           </h1>
         </Link>
       </div>
-      ;
     </div>
   );
 };
