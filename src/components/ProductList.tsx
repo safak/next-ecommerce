@@ -6,39 +6,39 @@ import Image from "next/image";
 const products = [
   {
     id: 1,
-    name: "Product 1",
+    name: "Casual White T-Shirt",
     price: "400 ETB",
     image1:
-      "https://images.pexels.com/photos/12093814/pexels-photo-12093814.jpeg",
+      "https://images.unsplash.com/photo-1598970434795-0c54fe7c0648?auto=format&fit=crop&w=800&q=80", // white tee
     image2:
-      "https://images.pexels.com/photos/33217640/pexels-photo-33217640.jpeg",
+      "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=800&q=80", // gray tee
   },
   {
     id: 2,
-    name: "Product 2",
+    name: "Slim Fit Black Tee",
     price: "350 ETB",
     image1:
-      "https://images.pexels.com/photos/12906347/pexels-photo-12906347.jpeg",
+      "https://images.unsplash.com/photo-1542060748-10c28b62716e?auto=format&fit=crop&w=800&q=80", // black tee
     image2:
-      "https://images.pexels.com/photos/33123984/pexels-photo-33123984.jpeg",
+      "https://images.unsplash.com/photo-1535008652995-e95986556e32?auto=format&fit=crop&w=800&q=80", // red tee
   },
   {
-    id: 2,
-    name: "Product 1",
-    price: "400 ETB",
+    id: 3,
+    name: "Denim Jacket Combo",
+    price: "1,200 ETB",
     image1:
-      "https://images.pexels.com/photos/12093814/pexels-photo-12093814.jpeg",
+      "https://images.pexels.com/photos/6311396/pexels-photo-6311396.jpeg?auto=compress&cs=tinysrgb&w=800", // light denim jacket
     image2:
-      "https://images.pexels.com/photos/33217640/pexels-photo-33217640.jpeg",
+      "https://images.pexels.com/photos/7697324/pexels-photo-7697324.jpeg?auto=compress&cs=tinysrgb&w=800", // darker denim jacket
   },
   {
     id: 4,
-    name: "Product 2",
-    price: "350 ETB",
+    name: "Urban Hoodie Pack",
+    price: "950 ETB",
     image1:
-      "https://images.pexels.com/photos/12906347/pexels-photo-12906347.jpeg",
+      "https://images.pexels.com/photos/7679729/pexels-photo-7679729.jpeg?auto=compress&cs=tinysrgb&w=800", // black hoodie
     image2:
-      "https://images.pexels.com/photos/33123984/pexels-photo-33123984.jpeg",
+      "https://images.pexels.com/photos/6858212/pexels-photo-6858212.jpeg?auto=compress&cs=tinysrgb&w=800", // light gray hoodie
   },
   // Add more products as needed...
 ];
