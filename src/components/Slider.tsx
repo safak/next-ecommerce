@@ -42,17 +42,27 @@ function Slider() {
         {slides.map(slide=>(
            <div key={slide.id} className={`${slide.bg} w-screen h-full flex flex-col gap-16 xl:flex-row`}>
             {/* TEXT CONTAINER */}
-             <div className='h-1/2 xl:w-1/2'>
-                <h2>{slide.description}</h2>
-                <h1>{slide.title}</h1>
-                <Link href={slide.url}><button>Shop Now</button></Link>
+             <div className='h-1/2 xl:w-1/2 flex items-center justify-center flex-col gap-8 2xl:gap-12 text-center xl:h-full'>
+                <h2 className='text-xl lg:text-3xl 2xl:text-5xl font-semibold '>{slide.description}</h2>
+                <h1 className='text-5xl lg:text-6xl 2xl:text-8xl font-semibold '>{slide.title}</h1>
+                <Link href={slide.url}><button className='rounded-md bg-black text-white px-3 py-4'>Shop Now</button></Link>
              </div>
             {/* IMAGE CONTAINER */}
-             <div className='relative w-1/2'>
+             <div className='relative h-1/2 xl:w-1/2 xl:h-full'>
                 <Image src={slide.img} alt='' fill sizes='100%' className='object-cover'/>
              </div>
            </div>
         ))}
+      </div>
+
+      <div>{ slides.map((slide , index)=>(
+             <div className={`w-3 h-3 rounded-full ring-1 ring-gray-600 cursor-pointer flex items-center justify-center ${current === index ? "scale-150" : ""}`} key={slide.id}>
+                {current === index && (
+                 <div className="w-2 h-2 bg-gray-600 rounded-full"></div>
+                )}
+             </div>
+        ))
+      }
       </div>
     </div>
   )
