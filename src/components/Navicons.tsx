@@ -21,7 +21,7 @@ function Navicons() {
 
   return (
     <div className='flex items-center gap-4 xl:gap-6 relative'>
-      <Image src='/profile.png' alt='' width={22} height={22} cursor-pointer onClick={handleProfile}/>
+      <Image src='/profile.png' alt='' width={22} height={22} className='cursor-pointer' onClick={handleProfile}/>
       {
         isProfileOpen && (
             <div className='absolute p-4 rounded-md top-12 left-0 text-sm bg-gray-100 z-20'>
@@ -30,9 +30,9 @@ function Navicons() {
             </div>
         )
       }
-      <Image src='/notification.png' alt='' width={22} height={22} cursor-pointer/>
+      <Image src='/notification.png' alt='' width={22} height={22} className='cursor-pointer'/>
       <div className='relative cursor-pointer'>
-        <Image src='/cart.png' alt='' width={22} height={22} cursor-pointer onClick={()=>setIsCartOpen((prev)=>!prev)}/>
+        <Image src='/cart.png' alt='' width={22} height={22} className='cursor-pointer' onClick={()=>setIsCartOpen((prev)=>!prev)}/>
         <div className='absolute -top-4 -right-4 w-6 h-6 bg-lama rounded-full flex items-center justify-center text-white text-sm '>2</div>
       </div>
       {
