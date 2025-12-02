@@ -2,6 +2,9 @@
 @tailwind components;
 @tailwind utilities;
 
-.scroll-bar-hide {
-    
+.scroll-bar-hide ::-webkit-scrollbar {
+    display: none;
+}
+.scroll-bar-hide{
+    scrollbar-width: none;
 }
